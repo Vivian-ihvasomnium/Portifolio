@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vivian Santana | Administradora e desenvolvedora front-end</title>
+  <meta name="description" content="Portfólio de Vivian Santana, administradora e desenvolvedora front-end.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&family=Lilita+One&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header id="header">
+    <nav class="nav" aria-label="Navegação principal">
+      <a href="#home" class="logo">Vivian <span>Santana</span></a>
+      <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
+      <ul class="menu" id="menu">
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#servicos">Serviços</a></li>
+        <li><a href="#portfolio">Portfólio</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container">
+        <div>
+          <h1 class="reveal">Olá, me chamo <span class="name">Vivian Santana</span></h1>
+          <p class="role reveal" data-delay="1" aria-live="polite">
+            sou <span class="accent" id="typed">administradora</span><span class="caret" aria-hidden="true"></span>
+          </p>
+          <p class="reveal" data-delay="1">Criativa, curiosa e apaixonada por tecnologia. Gosto de transformar ideias em projetos digitais, unindo desenvolvimento, design e criatividade.</p>
+          <div class="socials reveal" data-delay="2">
+            <a href="https://wa.me/55SEUNUMERO" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+            <a href="https://www.linkedin.com/in/SEU-PERFIL" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          </div>
+          <a href="curriculo.pdf" download class="btn reveal" data-delay="2">Baixar Currículo</a>
+        </div>
+        <div class="hex" data-parallax="25" aria-hidden="true">
+          <svg viewBox="0 0 440 480"><polygon points="220,40 400,140 400,340 220,440 40,340 40,140" fill="#5a1272" stroke="#5a1272" stroke-width="44" stroke-linejoin="round"/></svg>
+        </div>
+      </div>
+    </section>
+
+    <section class="about" id="sobre">
+      <div class="container">
+        <div class="hex reveal" data-parallax="-18" aria-hidden="true">
+          <svg viewBox="0 0 440 480"><polygon points="220,40 400,140 400,340 220,440 40,340 40,140" fill="none" stroke="#b310e6" stroke-width="30" stroke-linejoin="round"/></svg>
+        </div>
+        <div>
+          <h2 class="reveal">Sobre <span class="accent">mim</span></h2>
+          <h3 class="reveal" data-delay="1">Administradora e desenvolvedora Front-end</h3>
+          <p class="reveal" data-delay="1">Olá! Meu nome é Vivian Santana, tenho 21 anos e moro na zona leste da cidade de Guarulhos. Além de estudante de Administração, recentemente iniciei uma formação em Front-end, onde tenho tido a oportunidade de colocar toda minha criatividade em prática. Com essas duas áreas, venho descobrindo como a organização e a visão de negócios da Administração podem se unir à criatividade e à tecnologia do Front-end, transformando ideias e necessidades em experiências digitais funcionais e visualmente interessantes.</p>
+          <a href="#contato" class="btn reveal" data-delay="2">Saiba mais</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="services" id="servicos">
+      <div class="container">
+        <h2 class="section-title reveal">Meus <span class="accent">serviços</span></h2>
+        <div class="cards">
+          <article class="card reveal">
+            <i class="fa-solid fa-wrench" aria-hidden="true"></i>
+            <h3>Administração</h3>
+            <p>Estou no terceiro semestre de técnico em administração pela Etec de Guarulhos.</p>
+          </article>
+          <article class="card reveal" data-delay="1">
+            <i class="fa-solid fa-code" aria-hidden="true"></i>
+            <h3>FrontEnd</h3>
+            <p>Estou iniciando minha jornada em desenvolvimento de landing pages e estruturas HTML.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="projects" id="portfolio">
+      <h2 class="section-title reveal">Últimos <span class="accent">projetos</span></h2>
+      <div class="grid">
+        <a href="#" class="project p-care reveal" aria-label="Protótipo landing page Care Bears"><span>PROTÓTIPO LANDING PAGE<strong>CARE BEARS</strong></span></a>
+        <a href="#" class="project p-fit reveal" data-delay="1" aria-label="Estrutura HTML Fit Life"><span>Estrutura<strong>HTML</strong>FIT LIFE</span></a>
+        <a href="#" class="project p-port reveal" data-delay="2" aria-label="Portfólio"><span>portfólio</span></a>
+        <div class="project soon reveal"><span>Em breve</span></div>
+        <div class="project soon reveal" data-delay="1"><span>Em breve</span></div>
+        <div class="project soon reveal" data-delay="2"><span>Em breve</span></div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contato">
+    <div class="container">
+      <h2 class="reveal">Vamos <span class="accent">conversar?</span></h2>
+      <p class="reveal">Me chame no WhatsApp ou no LinkedIn.</p>
+      <div class="socials reveal">
+        <a href="https://wa.me/55SEUNUMERO" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+        <a href="https://www.linkedin.com/in/SEU-PERFIL" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+      </div>
+      <small>© <span id="year"></span> Vivian Santana</small>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
